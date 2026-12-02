@@ -30,10 +30,19 @@ docs/             plan, specs, AI development log
 
 ## Getting started
 
-Setup instructions will be added after Phase 1.
+Requirements: Node.js 22.12+ (or 20.19+), npm, Git.
+
+```bash
+npm ci
+npm run dev -w apps/web
+```
 
 ## Documentation
 
 - [Plan](docs/PLAN.md)
 - [AI development log](docs/AI-LOG.md)
 - [Agent rules](AGENTS.md)
+
+```
+
+```

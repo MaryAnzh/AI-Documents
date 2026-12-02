@@ -20,18 +20,14 @@ docs/             PLAN.md, AI-LOG.md, specs/
 
 ## Commands
 
-Planned, update after Phase 1:
-
 - Install: `npm install` (clean install: `npm ci`)
-- Dev stack: `docker compose up`
+- Dev stack: `docker compose up` (Phase 2)
 - Web dev: `npm run dev -w apps/web`
-- API dev: `npm run start:dev -w apps/api`
+- API dev: `npm run start:dev -w apps/api` (Phase 3)
 - Lint: `npm run lint`
 - Typecheck: `npm run typecheck`
 - Tests: `npm test`
 - Circular imports: `npm run circular`
-
-Workspaces are declared in the root `package.json` under `"workspaces": ["apps/*", "packages/*"]`.
 
 ## Working agreement
 
