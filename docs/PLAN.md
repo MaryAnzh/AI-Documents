@@ -4,21 +4,21 @@
 
 - [ ] State: Redux Toolkit + RTK Query
 - [ ] UI kit: custom, built on Emotion (tokens first)
-- [ ] Monorepo: npm workspaces
+- [x] Monorepo: npm workspaces
 - [ ] AI provider for text: Groq (recommended), fallback OpenRouter, local dev via Ollama
 - [ ] AI provider for vision: Gemini Flash free tier (recommended) or Groq vision model; compare in Phase 8
 
 ## Phase 1. Repo scaffolding
 
-- [ ] Monorepo: apps/web, apps/api, packages/shared
-- [ ] ESLint + Prettier + eslint-plugin-boundaries + TypeScript (`tsc --noEmit`)
-- [ ] `.env.example` committed, real `.env` ignored
-- [ ] Vitest configured for web and api
-- [ ] `vite-plugin-svgr` configured for `?react` imports
-- [ ] Husky: pre-commit runs lint-staged (eslint + prettier on staged files)
-- [ ] Husky: pre-push runs `tsc` and tests
-- [ ] AGENTS.md, docs/PLAN.md, docs/AI-LOG.md
-- [ ] GitHub Actions: lint, typecheck, test, `madge --circular`
+- [x] Monorepo: apps/web, apps/api, packages/shared
+- [x] ESLint + Prettier + eslint-plugin-boundaries + TypeScript (`tsc --noEmit`)
+- [x] `.env.example` committed, real `.env` ignored
+- [x] Vitest configured for web and api
+- [x] `vite-plugin-svgr` configured for `?react` imports
+- [x] Husky: pre-commit runs lint-staged (eslint + prettier on staged files)
+- [x] Husky: pre-push runs `tsc` and tests
+- [x] AGENTS.md, docs/PLAN.md, docs/AI-LOG.md
+- [x] GitHub Actions: lint, typecheck, test, `madge --circular`, PR template
 
 ## Phase 2. Infrastructure
 
