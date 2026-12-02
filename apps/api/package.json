@@ -1,0 +1,15 @@
+{
+  "name": "@ai-documents/api",
+  "version": "0.0.0",
+  "private": true,
+  "dependencies": {
+    "@ai-documents/shared": "*"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "vitest": "^5.1.2"
+  }
+}
