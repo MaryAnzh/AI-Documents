@@ -3,13 +3,25 @@
   "version": "0.0.0",
   "private": true,
   "dependencies": {
-    "@ai-documents/shared": "*"
+    "@ai-documents/shared": "*",
+    "@nestjs/common": "^12.6.3",
+    "@nestjs/core": "^12.6.3",
+    "@nestjs/platform-express": "^12.6.3",
+    "@nestjs/swagger": "^12.1.3",
+    "@prisma/adapter-pg": "^7.10.1",
+    "@prisma/client": "^7.10.1",
+    "dotenv": "^18.0.10",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2"
   },
   "scripts": {
     "typecheck": "tsc --noEmit",
     "test": "vitest run"
   },
   "devDependencies": {
+    "@nestjs/cli": "^12.0.15",
+    "prisma": "^7.10.1",
+    "tsx": "^4.23.15",
     "vitest": "^5.1.2"
   }
 }

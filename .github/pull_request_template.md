@@ -1,16 +1,18 @@
-## Summary
+## PR Name
+
+### Description:
 
 <!-- What does this PR do and why? -->
 
-## Related
+### Related:
 
 <!-- Links to the phase in docs/PLAN.md, spec in docs/specs/, issues -->
 
-## Changes
+### Changes
 
 -
 
-## How to verify
+### How to verify
 
 - [ ] `npm ci`
 - [ ] `npm run lint`
@@ -19,9 +21,6 @@
 - [ ] `npm run circular`
 - [ ] `npm run build -w @ai-documents/web` (if web changed)
 
-## Checklist
+##@ Done:
 
-- [ ] Tests added or updated for new behavior
-- [ ] Docs updated (README, docs/PLAN.md, docs/AI-LOG.md if needed)
-- [ ] No secrets committed
-- [ ] Pre-commit and pre-push hooks pass
+- [ ]

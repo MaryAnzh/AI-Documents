@@ -8,7 +8,7 @@
 - [ ] AI provider for text: Groq (recommended), fallback OpenRouter, local dev via Ollama
 - [ ] AI provider for vision: Gemini Flash free tier (recommended) or Groq vision model; compare in Phase 8
 
-## Phase 1. Repo scaffolding
+## Phase 1. Repo scaffolding. Done
 
 - [x] Monorepo: apps/web, apps/api, packages/shared
 - [x] ESLint + Prettier + eslint-plugin-boundaries + TypeScript (`tsc --noEmit`)
@@ -20,7 +20,9 @@
 - [x] AGENTS.md, docs/PLAN.md, docs/AI-LOG.md
 - [x] GitHub Actions: lint, typecheck, test, `madge --circular`, PR template
 
-## Phase 2. Infrastructure
+## Phase 2. Infrastructure ToDo
+
+Node v24.15.0
 
 - [ ] docker-compose: postgres, api, web
 - [ ] Prisma schema + first migration
